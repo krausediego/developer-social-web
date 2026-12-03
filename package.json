@@ -6,7 +6,7 @@
     "#/*": "./src/*"
   },
   "scripts": {
-    "dev": "vite dev --port 3000",
+    "dev": "vite dev",
     "generate-routes": "vite build",
     "build": "vite build",
     "preview": "vite preview",
@@ -15,6 +15,7 @@
     "check": "prettier --check .",
     "start": "node .output/server/index.mjs",
     "check:i18n": "inlang check --project ./project.inlang",
+    "api:generate": "orval --config ./orval.config.ts",
     "machine-translate": "inlang machine translate --project project.inlang",
     "lint:i18n": "eslint --config ./eslint.paraglide.config.mjs ."
   },
@@ -31,10 +32,13 @@
     "@tanstack/react-start": "1.169.5",
     "@tanstack/react-table": "9.3.1",
     "@tanstack/router-plugin": "^1.169.0",
+    "axios": "^1.8.4",
     "better-auth": "^1.5.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cn": "^0.5.2",
+    "date-fns": "^4.4.0",
+    "date-fns-tz": "^3.2.0",
     "lucide-react": "^0.577.0",
     "nitro": "3.0.260610-beta",
     "radix-ui": "^1.8.1",
@@ -56,6 +60,7 @@
     "@typescript-eslint/parser": "^8.71.2",
     "@vitejs/plugin-react": "^6.0.1",
     "eslint": "^9.20.0",
+    "orval": "^7.11.2",
     "prettier": "^3.8.1",
     "typescript": "^6.0.2",
     "vite": "^8.0.0"

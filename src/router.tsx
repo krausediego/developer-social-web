@@ -3,9 +3,10 @@ import { routeTree } from './routeTree.gen'
 
 import { setupRouterSsrQueryIntegration } from '@tanstack/react-router-ssr-query'
 
-import { queryClient } from '@/lib/tanstack-query'
+import { createQueryClient } from '@/lib/tanstack-query'
 
 export function getRouter() {
+  const queryClient = createQueryClient()
   const router = createTanStackRouter({
     routeTree,
     context: { queryClient },
