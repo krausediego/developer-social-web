@@ -7,8 +7,12 @@
  */
 
 export * from './githubIdentityDto';
+export * from './pickedGithubIdentityResponseDto';
+export * from './pickedProfileResponseDto';
 export * from './profileResponseDto';
 export * from './profileResponseDtoVisibility';
+export * from './profileStatsResponse';
+export * from './publicProfileResponseDto';
 export * from './updateProfileVisibilityDto';
 export * from './updateUserDto';
 export * from './updateUserDtoLocale';

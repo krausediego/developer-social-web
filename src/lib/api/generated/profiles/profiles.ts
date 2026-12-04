@@ -20,6 +20,10 @@ import type {
   UseQueryResult
 } from '@tanstack/react-query';
 
+import type {
+  PublicProfileResponseDto
+} from '../../model';
+
 import { axiosInstance } from '../../axios';
 
 
@@ -31,7 +35,7 @@ export const profilesControllerFindPublicProfile = (
 ) => {
       
       
-      return axiosInstance<void>(
+      return axiosInstance<PublicProfileResponseDto>(
       {url: `/api/v1/profiles/${githubLogin}`, method: 'GET', signal
     },
       );
